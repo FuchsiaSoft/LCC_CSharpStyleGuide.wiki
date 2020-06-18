@@ -13,4 +13,4 @@ There are only a few rules about what does and doesn't go in this guide and how 
 
 As long as you're following the above and you want to add something go ahead and issue a pull request for it.
 
-In terms of style of each page in this guide we try to keep it to about what would fit on a page of A4 if you were printing it.  If it's more than that you should consider splitting it into section and sub-pages.
+In terms of style of each page in this guide we try to keep it to about what would fit on a page of A4 if you were printing it, and if it goes beyond that consider breaking it into sections.  There will be exceptions to this of course, and some subjects require more content.  The most important thing is that each page in the guide talks about only 1 thing.
