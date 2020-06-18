@@ -19,3 +19,11 @@
 * [Design patterns we generally follow]()
 * [Code reviews]()
 * [Housekeeping sprints]()
+
+### [4 - Documentation]()
+* [Prioritising documentation]()
+* [UML that we use]()
+* [Project summary wiki]()
+
+### [5 - Handling sensitive data]()
+* [GDPR & the ICO]()
