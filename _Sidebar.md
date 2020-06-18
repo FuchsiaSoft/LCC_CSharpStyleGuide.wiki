@@ -1,10 +1,21 @@
 ## Navigation
 
-* ### [Section 1 - Introduction](Home)
+* ### [1 - Introduction](Home)
   * [Contributing to this guide](Contributing)
 
-* ### [Section 2 - Tooling & getting set up]()
+* ### [2 - Tooling & getting set up]()
   * [Visual Studio and VS Code]()
   * [Frameworks and SDKs]()
   * [Source control and TFS]()
   * [Project structure]()
+
+* ### [3 - Overarching team principles]()
+  * [Agile and iterative]()
+  * [Minimum Viable Product]()
+  * [Common sense and simplicity]()
+  * [Future maintainability]()
+  * [Risk based approach and balance]()
+  * [Principle of Least Astonishment]()
+  * [Design patterns we generally follow]()
+  * [Code reviews]()
+  * [Housekeeping sprints]()
