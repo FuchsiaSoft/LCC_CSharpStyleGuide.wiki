@@ -8,6 +8,7 @@ There are still a few specific considerations for project work that you should t
 
 ### In this section
 * [Code commenting](Commenting)
+* [Self documenting code](SelfDocumenting)
 * [Prioritising documentation](PrioritisingDocumentation)
 * [UML that we use](UML)
 * [Project summary wiki](SummaryWiki)
