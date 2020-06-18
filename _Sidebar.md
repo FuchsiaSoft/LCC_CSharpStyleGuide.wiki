@@ -21,7 +21,8 @@
 * [Housekeeping sprints]()
 
 ### [4 - Documentation](Documentation)
-* [Code commenting]()
+* [Code commenting](Commenting)
+* [Self documenting code](SelfDocumenting)
 * [Prioritising documentation]()
 * [UML that we use]()
 * [Project summary wiki]()
