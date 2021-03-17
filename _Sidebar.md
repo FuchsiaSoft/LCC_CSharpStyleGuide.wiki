@@ -19,6 +19,7 @@
 * [Design patterns we generally follow]()
 * [Code reviews]()
 * [Housekeeping sprints]()
+* [Testing]()
 
 ### [4 - Documentation](Documentation)
 * [Code commenting](Commenting)
