@@ -38,6 +38,7 @@
 
 ### [6 - Handling sensitive data]()
 * [GDPR & the ICO]()
+* [DPIAs]()
 * [Retention]()
 
 ### [7 - Accessibility]()
