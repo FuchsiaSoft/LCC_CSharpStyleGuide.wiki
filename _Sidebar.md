@@ -30,3 +30,9 @@
 ### [5 - Handling sensitive data]()
 * [GDPR & the ICO]()
 * [Retention]()
+
+### [6 - Deployment and architecture]()
+* [Managing downtime and deployments in general]()
+* [CI pipelines]()
+* [On-premises deployments]()
+* [Cloud deployments]()
