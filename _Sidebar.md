@@ -12,7 +12,6 @@
 
 ### [3 - Overarching team principles]()
 * [Typical product stack]()
-* [Style (css etc.)]()
 * [Agile and iterative]()
 * [Minimum Viable Product]()
 * [Common sense and simplicity]()
@@ -23,6 +22,11 @@
 * [Code reviews]()
 * [Housekeeping sprints]()
 
+### [4 - Style]()
+* [Main web content]()
+* [Internal applications]()
+* [Other branding]()
+
 ### [5 - Testing]()
 * [Our testing approach in general]()
 * [Selenium]()
@@ -30,27 +34,34 @@
 * [UAT]()
 * [Accessibility]()
 
-### [5 - Documentation](Documentation)
+### [6 - Documentation](Documentation)
 * [Code commenting](Commenting)
 * [Self documenting code](SelfDocumenting)
 * [Prioritising documentation](PrioritisingDocumentation)
 * [UML that we use]()
 * [Project summary wiki]()
 
+### [7 - Logging and auditing]()
+* [Application logs for debugging]()
+* [Logging user activities]()
+* [Auditing]()
+
 ### [6 - Handling sensitive data]()
 * [GDPR & the ICO]()
 * [DPIAs]()
 * [Retention]()
 
-### [7 - Accessibility]()
+### [8 - Accessibility]()
 * [WCAG]()
 * [DAWN]()
 
-### [8 - Application layer security]()
+### [9 - Application layer security]()
 * [OWASP]()
 * [OWASP ASVS]()
+* [AppCheck]()
+* [Full pen testing]()
 
-### [9 - Deployment and architecture]()
+### [10 - Deployment and architecture]()
 * [Managing downtime and deployments in general]()
 * [CI pipelines]()
 * [On-premises deployments]() (include where to hold file systems)
