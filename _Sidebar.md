@@ -12,6 +12,7 @@
 
 ### [3 - Overarching team principles]()
 * [Typical product stack]()
+* [Style (css etc.)]()
 * [Agile and iterative]()
 * [Minimum Viable Product]()
 * [Common sense and simplicity]()
