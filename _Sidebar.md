@@ -1,6 +1,7 @@
 ## Navigation
 
 ### [1 - Introduction](Home)
+* [How this guide is meant to work]()
 * [Contributing to this guide](Contributing)
 
 ### [2 - Tooling & getting set up]()
